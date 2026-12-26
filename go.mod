@@ -1,4 +1,4 @@
-module github.com/ThingsPanel/thingspanel-connector-kit/connectors/massrobotics
+module github.com/ThingsPanel/thingspanel-plugin-massrobotics
 
 go 1.22
 
